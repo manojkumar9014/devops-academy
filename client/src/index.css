@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #f4f6f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-subtle: #eef2f6;
+  --border-color: #dde3ea;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #0891b2;
+  --accent-hover: #0e7490;
+  --accent-soft: #ecfeff;
+}
+
+.dark {
+  --bg-canvas: #0b0f14;
+  --bg-surface: #11161d;
+  --bg-elevated: #161c24;
+  --bg-subtle: #1c2430;
+  --border-color: #232c38;
+  --text-primary: #e6edf3;
+  --text-secondary: #9fb0c3;
+  --text-muted: #6e7f91;
+  --accent: #22d3ee;
+  --accent-hover: #06b6d4;
+  --accent-soft: rgba(34, 211, 238, 0.1);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+}
+
+.surface-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.border-subtle {
+  border-color: var(--border-color);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Highlight.js dark/light clean token tuning */
+.hljs {
+  background: transparent !important;
+  color: #e6edf3;
+}
+.hljs-comment,
+.hljs-quote {
+  color: #7d8590;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #79c0ff;
+}
+.hljs-string,
+.hljs-doctag {
+  color: #a5d6ff;
+}
+.hljs-number,
+.hljs-literal {
+  color: #7ee787;
+}
+.hljs-title,
+.hljs-section,
+.hljs-attr,
+.hljs-attribute {
+  color: #67e8f9;
+}
+.hljs-built_in,
+.hljs-type {
+  color: #fbbf24;
+}
+.hljs-variable,
+.hljs-template-variable {
+  color: #fda4af;
+}
+.hljs-meta {
+  color: #94a3b8;
+}
+
+pre code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Light-mode code block surface remains dark for crisp engineering readability */
+.code-surface {
+  background-color: #0d1117;
+  color: #e6edf3;
+  border: 1px solid #21262d;
+}
